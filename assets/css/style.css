@@ -121,7 +121,7 @@ p{margin:0 0 1em}
 .person .links{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem;margin:0;font-size:.98rem}
 
 /* materials */
-.materials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.25rem,3vw,2.5rem)}
+.materials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.25rem,3vw,2.5rem)}
 .material{border-top:3px solid var(--indigo);padding-top:1rem}
 .material h3{font-size:1.2rem;margin-bottom:.4rem}
 .material p{font-size:1rem;color:var(--ink-soft);margin:0 0 .5rem}
